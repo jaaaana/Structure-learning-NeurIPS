@@ -1,0 +1,488 @@
+{
+  "topic_share_t": {
+    "baseline": {
+      "label": "persistence + year",
+      "features": [
+        "topic_share_t1",
+        "year"
+      ],
+      "n_splits_used": 5,
+      "note": "",
+      "r2_mean": 0.7346614983945774,
+      "r2_std": 0.13849752213201802,
+      "mae_mean": 0.009104619856983956,
+      "mae_std": 0.002103086984421201
+    },
+    "all_t1": {
+      "label": "all main t-1 predictors + year",
+      "features": [
+        "topic_share_t1",
+        "cross_topic_rate_t1",
+        "connectivity_t1_log",
+        "modularity_t1",
+        "year"
+      ],
+      "n_splits_used": 5,
+      "note": "",
+      "r2_mean": 0.7318587114528426,
+      "r2_std": 0.14854605804342771,
+      "mae_mean": 0.0091996742246459,
+      "mae_std": 0.001783315736948525
+    },
+    "all_t1_no_modularity": {
+      "label": "all_t1 minus modularity_t1 (size-confound check, see sensitivity_size_control)",
+      "features": [
+        "topic_share_t1",
+        "cross_topic_rate_t1",
+        "connectivity_t1_log",
+        "year"
+      ],
+      "n_splits_used": 5,
+      "note": "",
+      "r2_mean": 0.7392965393271815,
+      "r2_std": 0.13982829276130102,
+      "mae_mean": 0.009034353462419967,
+      "mae_std": 0.0017477214197479782
+    },
+    "graph_parents_nested_cv": {
+      "label": "baseline features + graph-selected predictors, nested per-fold bootstrap (150 reps/fold, continuous/Fisher-Z, threshold=0.5, base_seed=0 -> per-fold seeds 0..4)",
+      "base_seed": 0,
+      "features": [
+        "topic_share_t1",
+        "year"
+      ],
+      "per_fold_added": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "fold_diagnostics": [
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 78,
+          "row_counts_mean": 112.94,
+          "row_counts_max": 146,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 80,
+          "row_counts_mean": 113.46,
+          "row_counts_max": 167,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 71,
+          "row_counts_mean": 113.41333333333333,
+          "row_counts_max": 153,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 78,
+          "row_counts_mean": 114.0,
+          "row_counts_max": 151,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 82,
+          "row_counts_mean": 112.78666666666666,
+          "row_counts_max": 157,
+          "n_train_topics": 20
+        }
+      ],
+      "n_splits_used": 5,
+      "note": "no additional predictor cleared the threshold in any fold",
+      "r2_mean": 0.7346614983945762,
+      "r2_std": 0.13849752213202124,
+      "mae_mean": 0.009104619856983982,
+      "mae_std": 0.0021030869844211888
+    },
+    "threshold_robustness": {
+      "base_seed": 0,
+      "fold_diagnostics": [
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 78,
+          "row_counts_mean": 112.94,
+          "row_counts_max": 146,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 80,
+          "row_counts_mean": 113.46,
+          "row_counts_max": 167,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 71,
+          "row_counts_mean": 113.41333333333333,
+          "row_counts_max": 153,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 78,
+          "row_counts_mean": 114.0,
+          "row_counts_max": 151,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 82,
+          "row_counts_mean": 112.78666666666666,
+          "row_counts_max": 157,
+          "n_train_topics": 20
+        }
+      ],
+      "by_threshold": {
+        "0.3": {
+          "features": [
+            "topic_share_t1",
+            "year"
+          ],
+          "per_fold_added": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "n_splits_used": 5,
+          "note": "no additional predictor cleared this threshold in any fold",
+          "r2_mean": 0.7346614983945762,
+          "r2_std": 0.13849752213202124,
+          "mae_mean": 0.009104619856983982,
+          "mae_std": 0.0021030869844211888
+        },
+        "0.5": {
+          "features": [
+            "topic_share_t1",
+            "year"
+          ],
+          "per_fold_added": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "n_splits_used": 5,
+          "note": "no additional predictor cleared this threshold in any fold",
+          "r2_mean": 0.7346614983945762,
+          "r2_std": 0.13849752213202124,
+          "mae_mean": 0.009104619856983982,
+          "mae_std": 0.0021030869844211888
+        },
+        "0.7": {
+          "features": [
+            "topic_share_t1",
+            "year"
+          ],
+          "per_fold_added": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "n_splits_used": 5,
+          "note": "no additional predictor cleared this threshold in any fold",
+          "r2_mean": 0.7346614983945762,
+          "r2_std": 0.13849752213202124,
+          "mae_mean": 0.009104619856983982,
+          "mae_std": 0.0021030869844211888
+        }
+      }
+    }
+  },
+  "log1p_median_c2": {
+    "baseline": {
+      "label": "year only",
+      "features": [
+        "year"
+      ],
+      "n_splits_used": 5,
+      "note": "",
+      "r2_mean": 0.1202442352116327,
+      "r2_std": 0.2857370528195524,
+      "mae_mean": 0.5114125089734394,
+      "mae_std": 0.04622026868639579
+    },
+    "all_t1": {
+      "label": "all main t-1 predictors + year",
+      "features": [
+        "topic_share_t1",
+        "cross_topic_rate_t1",
+        "connectivity_t1_log",
+        "modularity_t1",
+        "year"
+      ],
+      "n_splits_used": 5,
+      "note": "",
+      "r2_mean": 0.29857233150931517,
+      "r2_std": 0.4264608873339897,
+      "mae_mean": 0.44134126092451814,
+      "mae_std": 0.05358344748589227
+    },
+    "all_t1_no_modularity": {
+      "label": "all_t1 minus modularity_t1 (size-confound check, see sensitivity_size_control)",
+      "features": [
+        "topic_share_t1",
+        "cross_topic_rate_t1",
+        "connectivity_t1_log",
+        "year"
+      ],
+      "n_splits_used": 5,
+      "note": "",
+      "r2_mean": 0.26228652479623127,
+      "r2_std": 0.36752737263650365,
+      "mae_mean": 0.45956540786502187,
+      "mae_std": 0.02165913307458777
+    },
+    "graph_parents_nested_cv": {
+      "label": "baseline features + graph-selected predictors, nested per-fold bootstrap (150 reps/fold, continuous/Fisher-Z, threshold=0.5, base_seed=0 -> per-fold seeds 0..4)",
+      "base_seed": 0,
+      "features": [
+        "year"
+      ],
+      "per_fold_added": [
+        [
+          "cross_topic_rate_t1"
+        ],
+        [
+          "cross_topic_rate_t1"
+        ],
+        [],
+        [
+          "cross_topic_rate_t1"
+        ],
+        []
+      ],
+      "fold_diagnostics": [
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 78,
+          "row_counts_mean": 112.94,
+          "row_counts_max": 146,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 80,
+          "row_counts_mean": 113.46,
+          "row_counts_max": 167,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 71,
+          "row_counts_mean": 113.41333333333333,
+          "row_counts_max": 153,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 78,
+          "row_counts_mean": 114.0,
+          "row_counts_max": 151,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 82,
+          "row_counts_mean": 112.78666666666666,
+          "row_counts_max": 157,
+          "n_train_topics": 20
+        }
+      ],
+      "n_splits_used": 5,
+      "note": "additional predictors selected per fold beyond the baseline: cross_topic_rate_t1 (3/5 folds)",
+      "r2_mean": 0.10421391761836893,
+      "r2_std": 0.3349255847627005,
+      "mae_mean": 0.5088729145418254,
+      "mae_std": 0.04152278286593557
+    },
+    "threshold_robustness": {
+      "base_seed": 0,
+      "fold_diagnostics": [
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 78,
+          "row_counts_mean": 112.94,
+          "row_counts_max": 146,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 80,
+          "row_counts_mean": 113.46,
+          "row_counts_max": 167,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 71,
+          "row_counts_mean": 113.41333333333333,
+          "row_counts_max": 153,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 78,
+          "row_counts_mean": 114.0,
+          "row_counts_max": 151,
+          "n_train_topics": 21
+        },
+        {
+          "n_boot_requested": 150,
+          "n_succeeded": 150,
+          "n_degenerate_skipped": 0,
+          "n_failed": 0,
+          "row_counts_min": 82,
+          "row_counts_mean": 112.78666666666666,
+          "row_counts_max": 157,
+          "n_train_topics": 20
+        }
+      ],
+      "by_threshold": {
+        "0.3": {
+          "features": [
+            "year"
+          ],
+          "per_fold_added": [
+            [
+              "cross_topic_rate_t1"
+            ],
+            [
+              "cross_topic_rate_t1",
+              "modularity_t1"
+            ],
+            [
+              "cross_topic_rate_t1"
+            ],
+            [
+              "cross_topic_rate_t1"
+            ],
+            [
+              "cross_topic_rate_t1"
+            ]
+          ],
+          "n_splits_used": 5,
+          "note": "selected per fold beyond baseline: cross_topic_rate_t1 (5/5 folds), modularity_t1 (1/5 folds)",
+          "r2_mean": 0.11998793034371709,
+          "r2_std": 0.34264704169771143,
+          "mae_mean": 0.5021415491704817,
+          "mae_std": 0.030480024182828847
+        },
+        "0.5": {
+          "features": [
+            "year"
+          ],
+          "per_fold_added": [
+            [
+              "cross_topic_rate_t1"
+            ],
+            [
+              "cross_topic_rate_t1"
+            ],
+            [],
+            [
+              "cross_topic_rate_t1"
+            ],
+            []
+          ],
+          "n_splits_used": 5,
+          "note": "selected per fold beyond baseline: cross_topic_rate_t1 (3/5 folds)",
+          "r2_mean": 0.10421391761836893,
+          "r2_std": 0.3349255847627005,
+          "mae_mean": 0.5088729145418254,
+          "mae_std": 0.04152278286593557
+        },
+        "0.7": {
+          "features": [
+            "year"
+          ],
+          "per_fold_added": [
+            [
+              "cross_topic_rate_t1"
+            ],
+            [],
+            [],
+            [],
+            []
+          ],
+          "n_splits_used": 5,
+          "note": "selected per fold beyond baseline: cross_topic_rate_t1 (1/5 folds)",
+          "r2_mean": 0.09796151063036025,
+          "r2_std": 0.3292423254663377,
+          "mae_mean": 0.5168304725288488,
+          "mae_std": 0.041697492277623906
+        }
+      }
+    }
+  }
+}

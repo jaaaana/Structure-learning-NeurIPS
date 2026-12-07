@@ -20,6 +20,12 @@ DATASETS = {
         "discretized_out": ROOT / "data" / "processed" / "topic_year_discretized_v5.csv",
         "report_out": ROOT / "reports" / "data_quality_v5.md",
     },
+    "v6": {
+        "raw": ROOT / "data" / "raw" / "nips-panel-v6.csv",
+        "continuous_out": ROOT / "data" / "processed" / "topic_year_continuous_v6.csv",
+        "discretized_out": ROOT / "data" / "processed" / "topic_year_discretized_v6.csv",
+        "report_out": ROOT / "reports" / "data_quality_v6.md",
+    },
 }
 
 ID_COLS = ["topic", "year"]

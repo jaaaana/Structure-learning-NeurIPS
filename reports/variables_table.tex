@@ -1,0 +1,71 @@
+% Табела на сите променливи (главен модел + само-сензитивни + исклучени +
+% контекстуални), според CLAUDE.md / reports/edge_constraints.md /
+% reports/data_quality_v5.md.
+% Самостоjно компилирачки документ (XeLaTeX или LuaLaTeX, поради кирилица).
+% За вметнување во дипломската, земи само `longtable`-опкружувањето подолу
+% (и додаj `\usepackage{longtable,booktabs}` + fontspec-поставките во преамбулата).
+\documentclass{article}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{macedonian}
+\setmainfont{Noto Serif}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+
+\begin{document}
+
+\begin{longtable}{p{2.6cm} p{4.3cm} p{2.6cm} p{3.6cm}}
+\caption{Опис на сите променливи во pipeline-от и нивната улога во моделот} \label{tab:variables} \\
+\hline
+\textbf{Променлива} & \textbf{Опис} & \textbf{Улога} & \textbf{Белешки} \\
+\hline
+\endfirsthead
+
+\multicolumn{4}{l}{\textit{-- продолжение од претходната страница}} \\
+\hline
+\textbf{Променлива} & \textbf{Опис} & \textbf{Улога} & \textbf{Белешки} \\
+\hline
+\endhead
+
+\hline
+\endfoot
+
+\multicolumn{4}{l}{\textbf{Егзогена / контекстна}} \\
+\hline
+\texttt{year} & Календарска година & Егзогена, tier 0 -- ниту еден раб не смее да покажува кон неа & Апсорбира заеднички временски трендови \\
+\hline
+
+\multicolumn{4}{l}{\textbf{Главни предиктори (t-1), tier 1}} \\
+\hline
+\texttt{topic\_share\_t1} & Удел на трудови од темата во вкупниот број трудови на конференциjата во година $t-1$ & Главен предиктор & -- \\
+\texttt{cross\_topic\_rate\_t1} & Дел од авторите на темата кои истата година објавиле трудови и во најмалку уште една друга тема & Главен предиктор & -- \\
+\texttt{connectivity\_t1} & Просечен степен на ко-авторската мрежа на темата & Главен предиктор & Логаритамски трансформирана во непрекинатата верзија (десна опашка) \\
+\texttt{modularity\_t1} & Модуларност (Louvain алгоритам) на истата ко-авторска мрежа & Главен предиктор & Коварира со големината на темата -- секоj идентификуван раб означен како size confound, толкувај внимателно \\
+\hline
+
+\multicolumn{4}{l}{\textbf{Главни исходи (t), tier 2}} \\
+\hline
+\texttt{topic\_share\_t} & Удел на трудови од темата во година $t$ & Главен исход & -- \\
+\texttt{log1p\_median\_c2} & $\log(1+\text{median\_cites\_2yr})$ & Главен исход & \texttt{median\_cites\_2yr} самата не се користи во истиот модел (детерминистичка трансформациjа) \\
+\hline
+
+\multicolumn{4}{l}{\textbf{Само за анализа на сензитивност -- алтернативни исходи}} \\
+\hline
+\texttt{topic\_growth} & $\log(\text{topic\_share\_t}+\varepsilon) - \log(\text{topic\_share\_t1}+\varepsilon)$, $\varepsilon{=}10^{-4}$ & Сензитивност-исход & Делумно механички зависен од \texttt{topic\_share\_t1}, веќе предиктор -- не е главен исход \\
+\texttt{hit\_rate\_2yr} & Дел од трудовите на темата чиj \texttt{c2} го достигнува 90-тиот перцентил за таа година & Сензитивност-исход & Ограничена пропорција, десно искривена (skew $\approx$ 1.1--1.2), коварира со \texttt{log1p\_median\_c2} ($r\approx0.58$) \\
+\hline
+
+\multicolumn{4}{l}{\textbf{Само за анализа на сензитивност -- контрола за големина}} \\
+\hline
+\texttt{n\_papers\_t1} & Број на трудови на темата во $t-1$ & Контрола за големина (сензитивност) & Логаритамски трансформирана, сопствен tier во \texttt{sensitivity\_size\_control} \\
+\hline
+
+\multicolumn{4}{l}{\textbf{Целосно исклучена}} \\
+\hline
+\texttt{bridge\_concentration\_t1} & Концентрација на „премостувачка'' улога (betweenness) кај мал број автори & Исклучена од главниот модел и секоjа сензитивност & Главно концентрирана на 0/1 (ефективно бинарна); познат проблем во пресметката на тежинска betweenness \\
+\hline
+\end{longtable}
+
+\end{document}

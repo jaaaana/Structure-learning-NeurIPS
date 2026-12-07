@@ -1,0 +1,203 @@
+{
+  "version": "v6",
+  "thresholds": {
+    "stable": 0.7,
+    "candidate": 0.3,
+    "gap": 0.3
+  },
+  "main_graph": {
+    "setting": {
+      "representation": "continuous",
+      "indep_test": "fisherz",
+      "alpha": 0.05,
+      "constrained": true
+    },
+    "edges": [
+      {
+        "src": "topic_share_t1",
+        "dst": "topic_share_t",
+        "tier": "stable",
+        "mean_rate": 1.0,
+        "same_direction_rate": 0.016,
+        "size_confound_flag": false
+      },
+      {
+        "src": "year",
+        "dst": "cross_topic_rate_t1",
+        "tier": "candidate",
+        "mean_rate": 0.437,
+        "same_direction_rate": 0.2,
+        "size_confound_flag": false
+      },
+      {
+        "src": "cross_topic_rate_t1",
+        "dst": "log1p_median_c2",
+        "tier": "candidate",
+        "mean_rate": 0.502,
+        "same_direction_rate": 0.07,
+        "size_confound_flag": false
+      },
+      {
+        "src": "year",
+        "dst": "connectivity_t1_log",
+        "tier": "stable",
+        "mean_rate": 0.997,
+        "same_direction_rate": 0.472,
+        "size_confound_flag": false
+      },
+      {
+        "src": "year",
+        "dst": "topic_share_t",
+        "tier": "ambiguous",
+        "mean_rate": 0.489,
+        "same_direction_rate": 0.116,
+        "size_confound_flag": false
+      },
+      {
+        "src": "year",
+        "dst": "log1p_median_c2",
+        "tier": "stable",
+        "mean_rate": 0.996,
+        "same_direction_rate": 0.122,
+        "size_confound_flag": false
+      }
+    ]
+  },
+  "tiers": {
+    "stable": [
+      {
+        "from": "topic_share_t1",
+        "to": "topic_share_t",
+        "continuous_rate": 1.0,
+        "discretized_rate": 1.0,
+        "mean_rate": 1.0,
+        "gap": 0.0,
+        "size_confound_flag": false
+      },
+      {
+        "from": "year",
+        "to": "connectivity_t1",
+        "continuous_rate": 1.0,
+        "discretized_rate": 0.994,
+        "mean_rate": 0.997,
+        "gap": 0.006,
+        "size_confound_flag": false
+      },
+      {
+        "from": "year",
+        "to": "log1p_median_c2",
+        "continuous_rate": 1.0,
+        "discretized_rate": 0.992,
+        "mean_rate": 0.996,
+        "gap": 0.008,
+        "size_confound_flag": false
+      }
+    ],
+    "candidate": [
+      {
+        "from": "cross_topic_rate_t1",
+        "to": "log1p_median_c2",
+        "continuous_rate": 0.64,
+        "discretized_rate": 0.364,
+        "mean_rate": 0.502,
+        "gap": 0.276,
+        "size_confound_flag": false
+      },
+      {
+        "from": "year",
+        "to": "cross_topic_rate_t1",
+        "continuous_rate": 0.484,
+        "discretized_rate": 0.39,
+        "mean_rate": 0.437,
+        "gap": 0.094,
+        "size_confound_flag": false
+      }
+    ],
+    "ambiguous": [
+      {
+        "from": "year",
+        "to": "topic_share_t",
+        "continuous_rate": 0.75,
+        "discretized_rate": 0.228,
+        "mean_rate": 0.489,
+        "gap": 0.522,
+        "size_confound_flag": false
+      },
+      {
+        "from": "connectivity_t1",
+        "to": "log1p_median_c2",
+        "continuous_rate": 0.056,
+        "discretized_rate": 0.782,
+        "mean_rate": 0.419,
+        "gap": 0.726,
+        "size_confound_flag": false
+      },
+      {
+        "from": "cross_topic_rate_t1",
+        "to": "topic_share_t",
+        "continuous_rate": 0.0,
+        "discretized_rate": 0.78,
+        "mean_rate": 0.39,
+        "gap": 0.78,
+        "size_confound_flag": false
+      },
+      {
+        "from": "modularity_t1",
+        "to": "log1p_median_c2",
+        "continuous_rate": 0.186,
+        "discretized_rate": 0.532,
+        "mean_rate": 0.359,
+        "gap": 0.346,
+        "size_confound_flag": true
+      },
+      {
+        "from": "topic_share_t1",
+        "to": "log1p_median_c2",
+        "continuous_rate": 0.01,
+        "discretized_rate": 0.458,
+        "mean_rate": 0.234,
+        "gap": 0.448,
+        "size_confound_flag": false
+      },
+      {
+        "from": "year",
+        "to": "topic_share_t1",
+        "continuous_rate": 0.026,
+        "discretized_rate": 0.394,
+        "mean_rate": 0.21,
+        "gap": 0.368,
+        "size_confound_flag": false
+      }
+    ],
+    "excluded": [],
+    "weak": [
+      {
+        "from": "year",
+        "to": "modularity_t1",
+        "continuous_rate": 0.172,
+        "discretized_rate": 0.26,
+        "mean_rate": 0.216,
+        "gap": 0.088,
+        "size_confound_flag": false
+      },
+      {
+        "from": "modularity_t1",
+        "to": "topic_share_t",
+        "continuous_rate": 0.092,
+        "discretized_rate": 0.328,
+        "mean_rate": 0.21,
+        "gap": 0.236,
+        "size_confound_flag": true
+      },
+      {
+        "from": "connectivity_t1",
+        "to": "topic_share_t",
+        "continuous_rate": 0.0,
+        "discretized_rate": 0.106,
+        "mean_rate": 0.053,
+        "gap": 0.106,
+        "size_confound_flag": false
+      }
+    ]
+  }
+}

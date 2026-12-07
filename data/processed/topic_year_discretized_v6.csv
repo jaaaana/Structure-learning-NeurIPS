@@ -1,0 +1,143 @@
+topic,year,n_papers,n_authors,n_papers_t1,n_authors_t1,topic_share_t1_bin,cross_topic_rate_t1_bin,connectivity_t1_bin,modularity_t1_bin,topic_growth_bin,log1p_median_c2_bin,hit_rate_2yr_bin,topic_share_t_bin,year_bin
+3D Shape Modeling and Analysis,2021,23,117,29,135,q1,q1,q3,q2,q1,q2,q3,q1,q2
+3D Shape Modeling and Analysis,2022,35,173,23,117,q1,q1,q3,q2,q3,q1,q3,q1,q2
+3D Shape Modeling and Analysis,2023,37,171,35,173,q1,q1,q3,q2,q1,q1,q2,q1,q3
+Advanced Bandit Algorithms Research,2014,28,63,27,66,q3,q1,q1,q1,q2,q2,q1,q3,q1
+Advanced Bandit Algorithms Research,2015,31,87,28,63,q3,q1,q1,q1,q3,q2,q1,q3,q1
+Advanced Bandit Algorithms Research,2016,43,119,31,87,q3,q1,q1,q2,q2,q2,q1,q3,q1
+Advanced Bandit Algorithms Research,2017,47,138,43,119,q3,q1,q1,q2,q2,q2,q1,q3,q1
+Advanced Bandit Algorithms Research,2018,47,145,47,138,q3,q2,q1,q2,q1,q2,q1,q2,q1
+Advanced Bandit Algorithms Research,2019,87,256,47,145,q2,q1,q1,q3,q3,q2,q1,q3,q1
+Advanced Bandit Algorithms Research,2020,109,327,87,256,q3,q2,q1,q3,q2,q2,q2,q3,q1
+Advanced Bandit Algorithms Research,2021,131,378,109,327,q3,q3,q1,q3,q2,q1,q1,q3,q2
+Advanced Bandit Algorithms Research,2022,135,447,131,378,q3,q3,q1,q3,q2,q1,q1,q2,q2
+Advanced Bandit Algorithms Research,2023,156,516,135,447,q2,q3,q2,q3,q2,q1,q1,q2,q3
+Advanced Bandit Algorithms Research,2024,40,160,156,516,q2,q3,q2,q3,q1,q1,q1,q1,q3
+Advanced Memory and Neural Computing,2023,22,111,20,86,q1,q1,q3,q1,q2,q2,q3,q1,q3
+Advanced Vision and Imaging,2022,38,188,26,111,q1,q1,q2,q2,q3,q3,q3,q1,q2
+Advanced Vision and Imaging,2023,52,240,38,188,q1,q1,q3,q2,q3,q2,q2,q1,q3
+Advanced Vision and Imaging,2024,22,136,52,240,q1,q1,q3,q3,q1,q1,q3,q1,q3
+Adversarial Robustness in Machine Learning,2019,87,356,51,180,q2,q2,q1,q3,q3,q3,q3,q3,q1
+Adversarial Robustness in Machine Learning,2020,109,419,87,356,q3,q2,q2,q3,q2,q3,q2,q3,q1
+Adversarial Robustness in Machine Learning,2021,131,543,109,419,q3,q3,q2,q3,q2,q1,q2,q3,q2
+Adversarial Robustness in Machine Learning,2022,154,669,131,543,q3,q3,q2,q3,q2,q2,q1,q3,q2
+Adversarial Robustness in Machine Learning,2023,150,662,154,669,q3,q2,q3,q3,q1,q1,q2,q2,q3
+Adversarial Robustness in Machine Learning,2024,31,152,150,662,q2,q2,q3,q3,q1,q1,q2,q1,q3
+Anomaly Detection Techniques and Applications,2022,24,130,22,80,q1,q3,q1,q2,q2,q2,q3,q1,q2
+Anomaly Detection Techniques and Applications,2023,33,160,24,130,q1,q3,q3,q1,q3,q2,q2,q1,q3
+Anomaly Detection Techniques and Applications,2024,26,122,33,160,q1,q2,q3,q2,q3,q1,q3,q1,q3
+Auction Theory and Applications,2022,23,84,20,69,q1,q3,q2,q1,q2,q1,q1,q1,q2
+Auction Theory and Applications,2023,30,107,23,84,q1,q2,q1,q1,q2,q1,q1,q1,q3
+Bayesian Modeling and Causal Inference,2016,21,64,23,66,q3,q1,q1,q1,q1,q1,q1,q2,q1
+Bayesian Modeling and Causal Inference,2019,28,83,33,106,q2,q1,q1,q1,q1,q2,q1,q1,q1
+Bayesian Modeling and Causal Inference,2020,43,140,28,83,q1,q3,q1,q1,q3,q2,q1,q2,q1
+Bayesian Modeling and Causal Inference,2021,45,146,43,140,q1,q3,q1,q2,q2,q1,q1,q1,q2
+Bayesian Modeling and Causal Inference,2022,47,175,45,146,q1,q2,q2,q2,q2,q1,q1,q1,q2
+Bayesian Modeling and Causal Inference,2023,69,249,47,175,q1,q2,q2,q2,q3,q1,q1,q1,q3
+Bayesian Modeling and Causal Inference,2024,23,99,69,249,q1,q3,q2,q2,q1,q1,q1,q1,q3
+Domain Adaptation and Few-Shot Learning,2018,48,205,23,87,q2,q2,q2,q1,q3,q3,q3,q2,q1
+Domain Adaptation and Few-Shot Learning,2019,63,284,48,205,q2,q1,q3,q2,q2,q3,q3,q2,q1
+Domain Adaptation and Few-Shot Learning,2020,127,523,63,284,q2,q2,q3,q2,q3,q3,q3,q3,q1
+Domain Adaptation and Few-Shot Learning,2021,166,688,127,523,q3,q2,q3,q3,q2,q2,q3,q3,q2
+Domain Adaptation and Few-Shot Learning,2022,186,851,166,688,q3,q3,q2,q3,q2,q2,q2,q3,q2
+Domain Adaptation and Few-Shot Learning,2023,176,846,186,851,q3,q2,q3,q3,q1,q1,q2,q2,q3
+Domain Adaptation and Few-Shot Learning,2024,21,115,176,846,q2,q3,q3,q3,q1,q1,q2,q1,q3
+Explainable Artificial Intelligence (XAI),2021,41,166,35,166,q1,q1,q3,q1,q2,q1,q2,q1,q2
+Explainable Artificial Intelligence (XAI),2022,61,271,41,166,q1,q2,q2,q3,q3,q2,q3,q2,q2
+Explainable Artificial Intelligence (XAI),2023,83,424,61,271,q1,q3,q3,q2,q3,q1,q2,q2,q3
+Explainable Artificial Intelligence (XAI),2024,20,112,83,424,q1,q2,q3,q1,q1,q2,q3,q1,q3
+Face and Expression Recognition,2024,22,95,23,114,q1,q2,q3,q1,q3,q1,q1,q1,q3
+Gaussian Processes and Bayesian Inference,2015,28,84,21,60,q2,q1,q1,q1,q3,q3,q1,q3,q1
+Gaussian Processes and Bayesian Inference,2016,21,62,28,84,q3,q2,q1,q1,q1,q3,q3,q2,q1
+Gaussian Processes and Bayesian Inference,2017,32,100,21,62,q2,q2,q1,q1,q3,q2,q2,q2,q1
+Gaussian Processes and Bayesian Inference,2018,35,117,32,100,q2,q2,q1,q1,q1,q3,q1,q2,q1
+Gaussian Processes and Bayesian Inference,2019,36,141,35,117,q2,q2,q1,q2,q1,q2,q2,q2,q1
+Gaussian Processes and Bayesian Inference,2020,45,166,36,141,q2,q2,q2,q2,q2,q2,q2,q2,q1
+Gaussian Processes and Bayesian Inference,2021,55,180,45,166,q1,q3,q2,q3,q2,q1,q1,q2,q2
+Gaussian Processes and Bayesian Inference,2022,42,148,55,180,q1,q3,q2,q2,q1,q1,q1,q1,q2
+Gaussian Processes and Bayesian Inference,2023,39,145,42,148,q1,q3,q1,q3,q1,q1,q1,q1,q3
+Generative Adversarial Networks and Image Synthesis,2017,35,138,20,80,q2,q3,q2,q1,q3,q3,q3,q2,q1
+Generative Adversarial Networks and Image Synthesis,2018,38,144,35,138,q2,q3,q2,q1,q1,q3,q3,q2,q1
+Generative Adversarial Networks and Image Synthesis,2019,61,232,38,144,q2,q3,q2,q2,q3,q3,q3,q2,q1
+Generative Adversarial Networks and Image Synthesis,2020,69,251,61,232,q2,q3,q2,q3,q2,q3,q3,q2,q1
+Generative Adversarial Networks and Image Synthesis,2021,71,273,69,251,q2,q3,q2,q3,q1,q1,q3,q2,q2
+Generative Adversarial Networks and Image Synthesis,2022,82,366,71,273,q2,q2,q2,q2,q2,q2,q2,q2,q2
+Generative Adversarial Networks and Image Synthesis,2023,109,536,82,366,q2,q3,q3,q3,q2,q2,q3,q2,q3
+Generative Adversarial Networks and Image Synthesis,2024,24,120,109,536,q2,q3,q3,q3,q1,q1,q2,q1,q3
+Human Pose and Action Recognition,2022,32,158,25,115,q1,q2,q2,q2,q2,q3,q2,q1,q2
+Human Pose and Action Recognition,2023,39,208,32,158,q1,q2,q3,q2,q2,q1,q3,q1,q3
+Human Pose and Action Recognition,2024,20,122,39,208,q1,q3,q3,q1,q2,q1,q2,q1,q3
+Machine Learning and Algorithms,2013,26,79,34,93,q3,q1,q1,q1,q1,q2,q3,q3,q1
+Machine Learning and Algorithms,2014,32,88,26,79,q3,q2,q1,q1,q3,q2,q1,q3,q1
+Machine Learning and Algorithms,2015,31,87,32,88,q3,q2,q1,q1,q2,q2,q1,q3,q1
+Machine Learning and Algorithms,2016,39,114,31,87,q3,q1,q1,q2,q2,q2,q1,q3,q1
+Machine Learning and Algorithms,2017,55,169,39,114,q3,q1,q1,q2,q3,q2,q2,q3,q1
+Machine Learning and Algorithms,2018,72,246,55,169,q3,q2,q1,q3,q2,q3,q2,q3,q1
+Machine Learning and Algorithms,2019,93,300,72,246,q3,q1,q2,q3,q2,q2,q2,q3,q1
+Machine Learning and Algorithms,2020,117,405,93,300,q3,q2,q1,q3,q2,q2,q2,q3,q1
+Machine Learning and Algorithms,2021,122,450,117,405,q3,q3,q2,q3,q2,q1,q2,q3,q2
+Machine Learning and Algorithms,2022,200,778,122,450,q2,q3,q2,q3,q3,q1,q1,q3,q2
+Machine Learning and Algorithms,2023,191,820,200,778,q3,q3,q2,q3,q1,q1,q2,q3,q3
+Machine Learning and Algorithms,2024,61,313,191,820,q2,q3,q3,q1,q1,q1,q2,q2,q3
+Multimodal Machine Learning Applications,2019,24,103,24,96,q2,q2,q2,q1,q1,q3,q2,q1,q1
+Multimodal Machine Learning Applications,2020,27,122,24,103,q1,q1,q2,q1,q1,q3,q3,q1,q1
+Multimodal Machine Learning Applications,2021,45,222,27,122,q1,q1,q2,q2,q3,q2,q3,q1,q2
+Multimodal Machine Learning Applications,2022,88,509,45,222,q1,q3,q3,q3,q3,q3,q3,q2,q2
+Multimodal Machine Learning Applications,2023,163,967,88,509,q2,q2,q3,q1,q3,q3,q3,q2,q3
+Multimodal Machine Learning Applications,2024,46,398,163,967,q2,q2,q3,q3,q1,q1,q2,q2,q3
+Natural Language Processing Techniques,2022,24,137,28,134,q1,q1,q3,q2,q1,q3,q3,q1,q2
+Natural Language Processing Techniques,2023,55,265,24,137,q1,q1,q3,q1,q3,q1,q3,q1,q3
+Natural Language Processing Techniques,2024,109,750,55,265,q1,q3,q3,q2,q3,q2,q3,q2,q3
+Neural Networks and Applications,2016,29,101,25,77,q3,q1,q1,q1,q1,q3,q3,q2,q1
+Neural Networks and Applications,2017,44,160,29,101,q2,q1,q1,q2,q3,q3,q3,q3,q1
+Neural Networks and Applications,2018,83,330,44,160,q3,q1,q2,q1,q3,q3,q3,q3,q1
+Neural Networks and Applications,2019,133,528,83,330,q3,q1,q2,q3,q3,q3,q3,q3,q1
+Neural Networks and Applications,2020,202,814,133,528,q3,q2,q2,q3,q3,q3,q3,q3,q1
+Neural Networks and Applications,2021,232,1028,202,814,q3,q1,q3,q3,q2,q1,q3,q3,q2
+Neural Networks and Applications,2022,338,1453,232,1028,q3,q1,q3,q3,q3,q1,q2,q3,q2
+Neural Networks and Applications,2023,381,1711,338,1453,q3,q1,q3,q3,q2,q1,q2,q3,q3
+Neural Networks and Applications,2024,187,862,381,1711,q3,q1,q3,q3,q1,q1,q2,q3,q3
+Neural dynamics and brain function,2021,24,98,27,101,q1,q1,q2,q2,q1,q2,q3,q1,q2
+Neural dynamics and brain function,2022,21,84,24,98,q1,q1,q3,q1,q1,q1,q1,q1,q2
+Neural dynamics and brain function,2023,41,179,21,84,q1,q1,q2,q1,q3,q1,q2,q1,q3
+Privacy-Preserving Technologies in Data,2020,37,119,33,101,q1,q1,q2,q1,q1,q3,q3,q1,q1
+Privacy-Preserving Technologies in Data,2021,59,233,37,119,q1,q3,q1,q1,q3,q2,q3,q2,q2
+Privacy-Preserving Technologies in Data,2022,77,318,59,233,q2,q2,q2,q2,q3,q1,q2,q2,q2
+Privacy-Preserving Technologies in Data,2023,116,462,77,318,q2,q2,q3,q1,q3,q1,q1,q2,q3
+Privacy-Preserving Technologies in Data,2024,22,150,116,462,q2,q2,q3,q3,q1,q1,q2,q1,q3
+Reinforcement Learning in Robotics,2018,59,208,32,141,q2,q2,q3,q1,q3,q3,q2,q3,q1
+Reinforcement Learning in Robotics,2019,90,354,59,208,q3,q1,q2,q2,q2,q3,q2,q3,q1
+Reinforcement Learning in Robotics,2020,130,487,90,354,q3,q2,q3,q1,q3,q3,q2,q3,q1
+Reinforcement Learning in Robotics,2021,170,676,130,487,q3,q3,q3,q2,q2,q1,q2,q3,q2
+Reinforcement Learning in Robotics,2022,188,782,170,676,q3,q3,q3,q2,q2,q1,q1,q3,q2
+Reinforcement Learning in Robotics,2023,190,872,188,782,q3,q1,q3,q3,q1,q1,q1,q3,q3
+Reinforcement Learning in Robotics,2024,42,188,190,872,q2,q2,q3,q3,q1,q1,q1,q1,q3
+Sparse and Compressive Sensing Techniques,2013,36,92,31,88,q3,q1,q1,q2,q3,q2,q2,q3,q1
+Sparse and Compressive Sensing Techniques,2014,43,125,36,92,q3,q1,q1,q1,q2,q3,q2,q3,q1
+Sparse and Compressive Sensing Techniques,2015,38,97,43,125,q3,q1,q1,q2,q2,q2,q2,q3,q1
+Sparse and Compressive Sensing Techniques,2016,52,136,38,97,q3,q2,q1,q2,q2,q2,q2,q3,q1
+Sparse and Compressive Sensing Techniques,2017,39,114,52,136,q3,q1,q1,q2,q1,q2,q1,q3,q1
+Sparse and Compressive Sensing Techniques,2018,40,118,39,114,q3,q2,q1,q2,q1,q2,q1,q2,q1
+Sparse and Compressive Sensing Techniques,2019,61,179,40,118,q2,q1,q1,q2,q2,q2,q1,q2,q1
+Sparse and Compressive Sensing Techniques,2020,53,166,61,179,q2,q3,q1,q3,q1,q2,q2,q2,q1
+Sparse and Compressive Sensing Techniques,2021,52,174,53,166,q2,q3,q1,q3,q1,q1,q1,q2,q2
+Sparse and Compressive Sensing Techniques,2022,43,149,52,174,q1,q2,q1,q3,q1,q1,q2,q1,q2
+Sparse and Compressive Sensing Techniques,2023,51,182,43,149,q1,q3,q2,q1,q2,q1,q1,q1,q3
+Statistical Methods and Inference,2020,31,105,29,79,q1,q3,q1,q2,q1,q1,q1,q1,q1
+Statistical Methods and Inference,2021,20,63,31,105,q1,q1,q1,q1,q1,q1,q1,q1,q2
+Statistical Methods and Inference,2022,29,101,20,63,q1,q3,q1,q1,q3,q1,q1,q1,q2
+Statistical Methods and Inference,2023,38,128,29,101,q1,q3,q1,q2,q2,q1,q1,q1,q3
+Stochastic Gradient Optimization Techniques,2017,34,102,22,76,q2,q1,q2,q1,q3,q3,q3,q2,q1
+Stochastic Gradient Optimization Techniques,2018,59,180,34,102,q2,q2,q1,q2,q3,q3,q2,q3,q1
+Stochastic Gradient Optimization Techniques,2019,73,234,59,180,q3,q3,q2,q2,q2,q3,q2,q2,q1
+Stochastic Gradient Optimization Techniques,2020,58,195,73,234,q2,q3,q1,q3,q1,q3,q2,q2,q1
+Stochastic Gradient Optimization Techniques,2021,90,295,58,195,q2,q3,q2,q1,q3,q1,q1,q2,q2
+Stochastic Gradient Optimization Techniques,2022,102,342,90,295,q2,q3,q2,q3,q2,q1,q1,q2,q2
+Stochastic Gradient Optimization Techniques,2023,83,290,102,342,q2,q3,q2,q3,q1,q1,q1,q2,q3
+Time Series Analysis and Forecasting,2024,23,118,23,105,q1,q1,q3,q1,q3,q2,q3,q1,q3
+Topic Modeling,2019,32,118,30,119,q2,q2,q2,q1,q1,q3,q3,q2,q1
+Topic Modeling,2020,49,280,32,118,q1,q3,q2,q1,q3,q3,q3,q2,q1
+Topic Modeling,2021,48,219,49,280,q2,q1,q3,q1,q1,q2,q3,q2,q2
+Topic Modeling,2022,94,596,48,219,q1,q1,q3,q2,q3,q3,q3,q2,q2
+Topic Modeling,2023,194,1130,94,596,q2,q1,q3,q1,q3,q3,q3,q3,q3
+Topic Modeling,2024,103,650,194,1130,q3,q2,q3,q2,q2,q1,q3,q2,q3

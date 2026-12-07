@@ -59,8 +59,12 @@ def load_continuous(version: str) -> pd.DataFrame:
     return df
 
 
+SIZE_BIN_VARIANT = "n_papers_t1_bin"
+
+
 def load_discretized(version: str) -> pd.DataFrame:
     df = pd.read_csv(DATASETS[version]["discretized_out"])
+    df[SIZE_BIN_VARIANT] = pd.qcut(df["n_papers_t1"], q=3, labels=["q1", "q2", "q3"], duplicates="drop")
     bin_cols = [c for c in df.columns if c.endswith("_bin")]
     for c in bin_cols:
         df[c] = df[c].astype("category").cat.codes
@@ -184,11 +188,25 @@ def run_grid(version: str) -> list:
         res["group"] = "sensitivity_no_year"
         results.append(res)
 
+    disc_size_predictors = DISCRETIZED_PREDICTORS + [SIZE_BIN_VARIANT]
     for alpha, constrained in product(ALPHAS, [True, False]):
         node_names = SIZE_CONTROL_PREDICTORS + CONTINUOUS_OUTCOMES
         res = run_one_setting(cont_df, node_names, "fisherz", alpha, constrained,
                                size_vars=SIZE_VARS)
         res["representation"] = "continuous"
+        res["group"] = "sensitivity_size_control"
+        results.append(res)
+
+        res = run_one_setting(cont_df, node_names, "kci", alpha, constrained,
+                               size_vars=SIZE_VARS)
+        res["representation"] = "continuous"
+        res["group"] = "sensitivity_size_control"
+        results.append(res)
+
+        node_names_disc = disc_size_predictors + DISCRETIZED_OUTCOMES
+        res = run_one_setting(disc_df, node_names_disc, "chisq", alpha, constrained,
+                               size_vars=SIZE_VARS)
+        res["representation"] = "discretized"
         res["group"] = "sensitivity_size_control"
         results.append(res)
 

@@ -1,7 +1,12 @@
 Проект и дипломска.docx
+diplomska*.pdf
 .venv/
 __pycache__/
 *.pyc
+
+# Scratch/throwaway pipeline runs -- final v6 outputs are already copied
+# into data/, reports/, and reports/pc_runs/ at the top level.
+experiments/
 
 # Third-party reference paper -- cite in the bibliography, don't redistribute.
 fgene-10-00524.pdf

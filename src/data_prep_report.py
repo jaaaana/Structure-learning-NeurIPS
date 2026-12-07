@@ -53,6 +53,39 @@ CITATION_NOTES = {
         "between the 2026-08-11 snapshot and OpenAlex's current data for "
         "these papers."
     ),
+    "v6": (
+        "This panel incorporates a second round of OpenAlex ghost-row "
+        "re-matching (re-searching by title for the papers that still had "
+        "no resolved `oa_work_id` after v5), raising matched coverage from "
+        "v5's ~92% to **98.54%** (20,030 / 20,326 papers).\n"
+        "\n"
+        "**Manual audit** (per supervisor request, before adopting the "
+        "expanded dataset): every accepted title match was sorted ascending "
+        "by its stored `oa_title_sim` score (difflib `SequenceMatcher` "
+        "ratio, `src/refresh_citations.py` `title_sim()`), and the lowest-"
+        "similarity matches were spot-checked by hand for wrong titles/"
+        "years, duplicate rows, and multiple papers resolved to the same "
+        "OpenAlex ID. This surfaced 6 bad matches out of 20,020 (0.03%): "
+        "two pairs of papers that had been matched to the same OpenAlex ID "
+        "(the lower-similarity paper in each pair had actually been "
+        "matched to an ID belonging to a different, exact-title-match "
+        "paper), plus 4 papers matched to the wrong OpenAlex record "
+        "entirely -- a companion Docker-image page, a companion dataset "
+        "page, an explainer blog post, and a different paper with a "
+        "similar name. All 6 were re-searched without the original "
+        "year-window restriction and resolved to their correct record "
+        "(similarity 1.0 in every case). Two of the six ('Generative "
+        "Adversarial Nets', 'Attention is All You Need') have messy "
+        "`publication_year` metadata on OpenAlex itself (a known OpenAlex "
+        "data-quality quirk for heavily-recrawled, highly-cited papers) -- "
+        "verified not to affect this pipeline, since the citation-window "
+        "computation (`compute_c2_c3`) uses this panel's own ground-truth "
+        "`year` column, not OpenAlex's `publication_year` field, to index "
+        "into the per-year `counts_by_year` breakdown.\n"
+        "\n"
+        "After these fixes, the final panel has 174 topic-year rows across "
+        "30 topics (v5: 161 rows, 28 topics)."
+    ),
 }
 
 TOPIC_NOTES = {
@@ -74,6 +107,13 @@ TOPIC_NOTES = {
         "data error -- documented here, plus in the retained "
         "`nips-topic-merge-map.json` output, which lists every raw-label -> "
         "canonical-label merge decision v5 made."
+    ),
+    "v6": (
+        "v6 has 30 unique topics after merging (v5 had 28). Same "
+        "`merge_topics()` mechanics as v4/v5 -- the shift comes from the "
+        "ghost-fix recovery and audit corrections changing which papers "
+        "(and therefore which raw `primary_topic` labels) enter the "
+        "clustering input, not from any change to the merge algorithm."
     ),
 }
 
