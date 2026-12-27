@@ -93,6 +93,16 @@ same pattern rather than branching internally on version-specific logic.
    (`reports/pc_settings_comparison[_v5].md`) plus raw results JSON
    (`reports/pc_runs/pc_runs[_v5].json`).
 
+**ReActBN** (`src/reactbn/`) — LLM-guided alternative to Step 3, after arXiv
+2511.00574, on the PC main model's variables and rows. `model.py` is the
+search (BIC scorers, candidate moves, tabu list, SHD/NHD) and the LLM-free
+stand-in policies; `llm.py` is the Claude side (PromptBN start graph, per-step
+choice, answer validation); `learning.py` runs the grid {discretized,
+continuous} x {main, temporal, none constraints} and writes
+`reports/reactbn/`. It reads its tiers from `constraints.py`. `greedy` and
+`random` results are baselines, never ReActBN results. Keep Step 1-5 findings
+out of the prompts in `llm.py`, or the LLM will repeat them back.
+
 **Main model** (current, per the 2026-08-19 correction — see
 below): predictors `topic_share_t1`, `cross_topic_rate_t1`, `connectivity_t1`
 (log-transformed for the continuous run), `modularity_t1`, plus exogenous
