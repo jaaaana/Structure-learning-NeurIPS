@@ -38,6 +38,21 @@ python src/predictive_usefulness.py  # Step 5a: baseline vs. graph-selected pred
 python src/final_graph.py            # Step 5b: final tiered graph + team deliverable
 ```
 
+### ReActBN (LLM-guided comparison)
+
+```bash
+python src/reactbn/learning.py --policy greedy             # free, no LLM: plain BIC hill climbing
+python src/reactbn/learning.py --policy random             # free, no LLM: random choice among the candidates
+python src/reactbn/learning.py --model claude-haiku-5-5 --representation discretized --constraints main --runs 1   # cheap trial
+python src/reactbn/learning.py                             # ReActBN with claude-sonnet-5-6, 5 runs per setting
+```
+
+The last two call the Claude API and cost money: set `ANTHROPIC_API_KEY`
+first. Each run is saved as it finishes, so rerunning the same command after
+an interruption continues where it stopped. All policies for one version
+share one report, `reports/reactbn/settings_comparison{_v}.md`, which is
+rewritten each time.
+
 `src/refresh_citations.py` only needs to be rerun if the raw citation panel
 itself must be regenerated from OpenAlex -- **not needed for the thesis now**
 that V5 is frozen. See the caveat below before ever rerunning it.
@@ -55,6 +70,7 @@ the code:
 | `LOUVAIN_SEED` | `42` | `refresh_citations.py` | Louvain community detection inside `graph_metrics`, which determines `modularity_t1` -- the one seed that affects the frozen dataset itself, not just a stability add-on |
 | `ALPHAS` | `[0.01, 0.05, 0.10]` | `pc_learning.py` | PC algorithm significance grid |
 | `GRAPH_PARENT_THRESHOLD` | `0.5` | `predictive_usefulness.py` | per-fold predictor-selection adjacency cutoff (nested CV) |
+| `TOP_K` / `MAX_ITER` / `TABU_LENGTH` | `10` / `20` / `100` | `reactbn/model.py` | ReActBN search, values from the paper |
 | `STABLE_THRESHOLD` / `CANDIDATE_THRESHOLD` / `GAP_THRESHOLD` | `0.7` / `0.3` / `0.3` | `final_graph.py` | bootstrap-adjacency tier classification (descriptive buckets, not significance -- see `final_team_deliverable*.md`) |
 
 These two threshold sets are deliberately different numbers for different
